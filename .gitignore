@@ -1,18 +1,30 @@
-# Python virtual environments
-venv/
-ENV/
-env/
-.venv/
-
-# Python cache
+# Python bytecode and cache
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
 
-# OS files
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Installer and binary files
+*.exe
+*.msi
+*.zip
+*.tar
+*.gz
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.iml
+
+# OS-specific files
 .DS_Store
 Thumbs.db
 
-# IDE settings
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
